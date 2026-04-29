@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="beritaWebView" type="id" />
+    <item name="kampusWebView" type="id" />
+    <item name="eCommerceWebView" type="id" />
+</resources>
